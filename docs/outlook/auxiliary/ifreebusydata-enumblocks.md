@@ -34,7 +34,7 @@ _ppenumfb_
     
 _ftmStart_
   
-> [in] The start time for the enumeration. It is expressed in [FILETIME](https://learn.microsoft.com/windows/win32/api/minwinbase/ns-minwinbase-filetime).
+> [in] The start time for the enumeration. It is expressed in [FILETIME](/windows/win32/api/minwinbase/ns-minwinbase-filetime).
     
 _ftmEnd_
   
